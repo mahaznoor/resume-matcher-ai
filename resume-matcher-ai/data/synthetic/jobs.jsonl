@@ -1,0 +1,60 @@
+{"created_at":"2026-01-01T00:00:00Z","job_id":"J001","preferred_skills":["Scikit-learn","Git","Pandas"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-01-18T13:00:00Z","job_id":"J002","preferred_skills":["PostgreSQL","Python","Pandas"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-01-05T03:00:00Z","job_id":"J003","preferred_skills":["Git","Docker","SQL"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-01-14T19:00:00Z","job_id":"J004","preferred_skills":["Git","REST APIs"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-01-11T09:00:00Z","job_id":"J005","preferred_skills":["SQL","Git","Docker"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-01-20T22:00:00Z","job_id":"J006","preferred_skills":["Scikit-learn","Machine Learning","Embeddings"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-01-07T06:00:00Z","job_id":"J007","preferred_skills":["Docker","Linux","Pandas","PostgreSQL"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-01-21T05:00:00Z","job_id":"J008","preferred_skills":["Git","REST APIs","PostgreSQL"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-01-18T15:00:00Z","job_id":"J009","preferred_skills":["REST APIs","Python","Docker"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-01-01T16:00:00Z","job_id":"J010","preferred_skills":["SQL","NLP"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
+{"created_at":"2026-02-05T01:00:00Z","job_id":"J011","preferred_skills":["Scikit-learn","Pandas","NumPy","Git"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-02-10T21:00:00Z","job_id":"J012","preferred_skills":["Python","PostgreSQL","Pandas"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-02-07T17:00:00Z","job_id":"J013","preferred_skills":["Docker","Git"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-02-04T19:00:00Z","job_id":"J014","preferred_skills":["REST APIs","Git"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-02-08T16:00:00Z","job_id":"J015","preferred_skills":["Git","SQL","Docker"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-02-13T13:00:00Z","job_id":"J016","preferred_skills":["Scikit-learn","Embeddings","Machine Learning"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-02-09T06:00:00Z","job_id":"J017","preferred_skills":["Linux","PostgreSQL","Pandas","Docker"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-02-07T09:00:00Z","job_id":"J018","preferred_skills":["REST APIs","Git","PostgreSQL"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-02-06T23:00:00Z","job_id":"J019","preferred_skills":["Python","Docker"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-02-14T08:00:00Z","job_id":"J020","preferred_skills":["SQL","Scikit-learn","NLP"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
+{"created_at":"2026-03-01T10:00:00Z","job_id":"J021","preferred_skills":["NumPy","Scikit-learn","Git"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-03-11T19:00:00Z","job_id":"J022","preferred_skills":["PostgreSQL","Pandas"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-03-16T18:00:00Z","job_id":"J023","preferred_skills":["SQL","Docker","Git"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-03-06T16:00:00Z","job_id":"J024","preferred_skills":["REST APIs","React"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-03-14T17:00:00Z","job_id":"J025","preferred_skills":["SQL","Docker","Git"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-03-07T21:00:00Z","job_id":"J026","preferred_skills":["Machine Learning","Scikit-learn","Embeddings"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-03-07T19:00:00Z","job_id":"J027","preferred_skills":["Linux","Docker","PostgreSQL","Pandas"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-03-12T14:00:00Z","job_id":"J028","preferred_skills":["Git","REST APIs"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-03-02T21:00:00Z","job_id":"J029","preferred_skills":["Python","Docker","REST APIs"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-03-09T17:00:00Z","job_id":"J030","preferred_skills":["SQL","NLP","Scikit-learn"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
+{"created_at":"2026-04-16T01:00:00Z","job_id":"J031","preferred_skills":["NumPy","Pandas","Scikit-learn"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-04-04T05:00:00Z","job_id":"J032","preferred_skills":["PostgreSQL","Python"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-04-07T21:00:00Z","job_id":"J033","preferred_skills":["Git","Docker"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-04-04T06:00:00Z","job_id":"J034","preferred_skills":["REST APIs","React","Git"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-04-01T14:00:00Z","job_id":"J035","preferred_skills":["SQL","Git","Docker"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-04-02T05:00:00Z","job_id":"J036","preferred_skills":["Scikit-learn","Embeddings","Machine Learning"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-04-09T13:00:00Z","job_id":"J037","preferred_skills":["Linux","Docker","Pandas"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-04-14T10:00:00Z","job_id":"J038","preferred_skills":["PostgreSQL","REST APIs"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-04-18T00:00:00Z","job_id":"J039","preferred_skills":["REST APIs","Docker"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-04-03T11:00:00Z","job_id":"J040","preferred_skills":["NLP","Scikit-learn"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
+{"created_at":"2026-05-20T02:00:00Z","job_id":"J041","preferred_skills":["Pandas","NumPy","Git"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-05-01T15:00:00Z","job_id":"J042","preferred_skills":["PostgreSQL","Python"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-05-05T23:00:00Z","job_id":"J043","preferred_skills":["Git","Docker","SQL"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-05-10T21:00:00Z","job_id":"J044","preferred_skills":["React","REST APIs","Git"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-05-02T00:00:00Z","job_id":"J045","preferred_skills":["Git","SQL","Docker"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-05-07T23:00:00Z","job_id":"J046","preferred_skills":["Embeddings","Machine Learning","Scikit-learn"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-05-06T05:00:00Z","job_id":"J047","preferred_skills":["Docker","PostgreSQL"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-05-04T05:00:00Z","job_id":"J048","preferred_skills":["Git","PostgreSQL"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-05-21T17:00:00Z","job_id":"J049","preferred_skills":["Python","Docker"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-05-09T03:00:00Z","job_id":"J050","preferred_skills":["Scikit-learn","NLP"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
+{"created_at":"2026-06-11T11:00:00Z","job_id":"J051","preferred_skills":["NumPy","Scikit-learn"],"required_skills":["Python","Machine Learning"],"title":"AI/ML Engineering Intern"}
+{"created_at":"2026-06-10T19:00:00Z","job_id":"J052","preferred_skills":["Python","Pandas"],"required_skills":["SQL","Excel"],"title":"Junior Data Analyst"}
+{"created_at":"2026-06-16T14:00:00Z","job_id":"J053","preferred_skills":["Git","Docker","SQL"],"required_skills":["Python","REST APIs","FastAPI"],"title":"Python Backend Developer"}
+{"created_at":"2026-06-19T18:00:00Z","job_id":"J054","preferred_skills":["Git","REST APIs","React"],"required_skills":["JavaScript","HTML","CSS"],"title":"Junior Frontend Developer"}
+{"created_at":"2026-06-01T10:00:00Z","job_id":"J055","preferred_skills":["SQL","Docker"],"required_skills":["JavaScript","Node.js","REST APIs"],"title":"Node.js Developer"}
+{"created_at":"2026-06-09T11:00:00Z","job_id":"J056","preferred_skills":["Scikit-learn","Machine Learning"],"required_skills":["Python","NLP"],"title":"NLP Engineering Intern"}
+{"created_at":"2026-06-16T14:00:00Z","job_id":"J057","preferred_skills":["Docker","Pandas","Linux"],"required_skills":["Python","SQL"],"title":"Junior Data Engineer"}
+{"created_at":"2026-06-18T03:00:00Z","job_id":"J058","preferred_skills":["Git","REST APIs"],"required_skills":["JavaScript","React","Node.js"],"title":"Full Stack Developer"}
+{"created_at":"2026-06-09T04:00:00Z","job_id":"J059","preferred_skills":["Python","Docker"],"required_skills":["Linux","Git"],"title":"DevOps Trainee"}
+{"created_at":"2026-06-03T00:00:00Z","job_id":"J060","preferred_skills":["Scikit-learn","NLP"],"required_skills":["Python","Embeddings"],"title":"Search & Ranking Intern"}
