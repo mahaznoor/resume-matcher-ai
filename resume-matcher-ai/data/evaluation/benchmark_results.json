@@ -1,0 +1,362 @@
+{
+  "overall": {
+    "Hybrid matcher": {
+      "hard_negatives_top5": 0.0,
+      "ndcg_at_10": 0.9991337478668895,
+      "precision_at_5": 0.9500000000000001
+    },
+    "Keyword baseline": {
+      "hard_negatives_top5": 0.0,
+      "ndcg_at_10": 0.9970674695948691,
+      "precision_at_5": 0.9500000000000001
+    }
+  },
+  "pair_count": 120,
+  "per_query": [
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "BE-E",
+      "resume_length": "long",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "BE-E",
+      "resume_length": "long",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 0.9839574850912439,
+      "precision_at_5": 0.8,
+      "query_id": "BE-F",
+      "resume_length": "short",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 0.8,
+      "query_id": "BE-F",
+      "resume_length": "short",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 0.9859228963679927,
+      "precision_at_5": 1.0,
+      "query_id": "BE-N",
+      "resume_length": "short",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "BE-N",
+      "resume_length": "short",
+      "role_family": "Backend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "DA-E",
+      "resume_length": "long",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 0.9946757207234799,
+      "precision_at_5": 1.0,
+      "query_id": "DA-E",
+      "resume_length": "long",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "DA-F",
+      "resume_length": "short",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "DA-F",
+      "resume_length": "short",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "DA-N",
+      "resume_length": "short",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "DA-N",
+      "resume_length": "short",
+      "role_family": "Data"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "FE-E",
+      "resume_length": "long",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "FE-E",
+      "resume_length": "long",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 0.9949292536791942,
+      "precision_at_5": 0.8,
+      "query_id": "FE-F",
+      "resume_length": "short",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 0.9949292536791942,
+      "precision_at_5": 0.8,
+      "query_id": "FE-F",
+      "resume_length": "short",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "FE-N",
+      "resume_length": "short",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "FE-N",
+      "resume_length": "short",
+      "role_family": "Frontend"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "ML-E",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "ML-E",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 0.8,
+      "query_id": "ML-F",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    },
+    {
+      "experience_slice": "fresh_grad",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 0.8,
+      "query_id": "ML-F",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Keyword baseline",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "ML-N",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    },
+    {
+      "experience_slice": "experienced",
+      "hard_negatives_top5": 0,
+      "method": "Hybrid matcher",
+      "ndcg_at_10": 1.0,
+      "precision_at_5": 1.0,
+      "query_id": "ML-N",
+      "resume_length": "short",
+      "role_family": "AI/ML"
+    }
+  ],
+  "query_count": 12,
+  "slices": {
+    "experience_slice": {
+      "experienced": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.999334465090435,
+          "precision_at_5": 1.0
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9982403620459991,
+          "precision_at_5": 1.0
+        }
+      },
+      "fresh_grad": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9987323134197985,
+          "precision_at_5": 0.8500000000000001
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9947216846926095,
+          "precision_at_5": 0.8500000000000001
+        }
+      }
+    },
+    "resume_length": {
+      "long": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.99822524024116,
+          "precision_at_5": 1.0
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 1.0,
+          "precision_at_5": 1.0
+        }
+      },
+      "short": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9994365837421326,
+          "precision_at_5": 0.9333333333333331
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9960899594598255,
+          "precision_at_5": 0.9333333333333331
+        }
+      }
+    },
+    "role_family": {
+      "AI/ML": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 1.0,
+          "precision_at_5": 0.9333333333333332
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 1.0,
+          "precision_at_5": 0.9333333333333332
+        }
+      },
+      "Backend": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 1.0,
+          "precision_at_5": 0.9333333333333332
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.9899601271530788,
+          "precision_at_5": 0.9333333333333332
+        }
+      },
+      "Data": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.99822524024116,
+          "precision_at_5": 1.0
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 1.0,
+          "precision_at_5": 1.0
+        }
+      },
+      "Frontend": {
+        "Hybrid matcher": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.998309751226398,
+          "precision_at_5": 0.9333333333333332
+        },
+        "Keyword baseline": {
+          "hard_negatives_top5": 0.0,
+          "ndcg_at_10": 0.998309751226398,
+          "precision_at_5": 0.9333333333333332
+        }
+      }
+    }
+  }
+}

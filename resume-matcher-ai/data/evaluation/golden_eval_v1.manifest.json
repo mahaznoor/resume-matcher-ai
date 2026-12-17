@@ -1,0 +1,24 @@
+{
+  "fresh_grad_pairs": 40,
+  "hard_negatives": 24,
+  "labeling_note": "Editorial synthetic labels authored before evaluation. Independent two-reviewer verification and 85% agreement not yet performed. Actual counts documented, no forced balancing after scoring.",
+  "labels": {
+    "0": 30,
+    "1": 22,
+    "2": 23,
+    "3": 45
+  },
+  "long_pairs": 30,
+  "pairs": 120,
+  "queries": 12,
+  "role_families": {
+    "AI/ML": 30,
+    "Backend": 30,
+    "Data": 30,
+    "Frontend": 30
+  },
+  "sha256": "abdd8656ed5e96e45b6a13457f1c540d246fc4a668d472bdf7453c357524cdec",
+  "short_pairs": 90,
+  "status": "frozen_synthetic_unadjudicated",
+  "version": "golden-v1"
+}
