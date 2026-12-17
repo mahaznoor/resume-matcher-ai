@@ -127,18 +127,19 @@ class HybridMatcher:
                 if "empty vocabulary" not in str(exc).lower():
                     raise
 
-    def _components(self, candidate: dict, skills: set[str], job_id: str,
-                    cosine: float) -> dict:
-        required, preferred = self.requirements[job_id]
+    def _components(self, candidate: dict, skills: set[str], job: dict,
+                    requirements: tuple[set[str], set[str]], cosine: float) -> dict:
+        job_id = job["job_id"]
+        required, preferred = requirements
         values = {
             "mandatory": _coverage(skills, required, empty=1.0),
             "preferred": _coverage(skills, preferred, empty=0.0),
             "text_similarity": min(max(float(cosine), 0.0), 1.0),
-            "experience_alignment": _experience(candidate, self.jobs[job_id]),
+            "experience_alignment": _experience(candidate, job),
         }
         # An empty record is not evidence of a fit. Do not let vacuous
         # constraints or experience alone create a misleading score.
-        if (not required and not preferred and not self.jobs[job_id].get("technical_text", "").strip()) or (
+        if (not required and not preferred and not job.get("technical_text", "").strip()) or (
             not skills and not candidate.get("technical_text", "").strip()
         ):
             values = {name: 0.0 for name in COMPONENTS}
@@ -177,12 +178,30 @@ class HybridMatcher:
             # TF-IDF defaults to unit L2 norms; sparse dot product is cosine.
             subset = self.job_vectors[[self.positions[job_id] for job_id in ids]]
             similarities = (subset @ vector.T).toarray().ravel()
-        ranked = [self._components(candidate, skills, job_id, similarity)
+        ranked = [self._components(candidate, skills, self.jobs[job_id],
+                                   self.requirements[job_id], similarity)
                   for job_id, similarity in zip(ids, similarities)]
         return sorted(ranked, key=lambda row: (-row["score"], row["job_id"]))
 
     def score(self, candidate: dict, job_id: str) -> dict:
         return self.rank(candidate, [job_id])[0]
+
+    def score_external(self, candidate: dict, job: dict) -> dict:
+        """Score an ad-hoc job using the already-fitted, read-only vocabulary.
+
+        Never fit or insert the new job into the catalog. Both documents are
+        transformed together, so simultaneous API requests share no job state.
+        """
+        skills = _candidate_skills(candidate)
+        required, preferred = _job_skills(job)
+        cosine = 0.0
+        if self.job_vectors is not None:
+            vectors = self.vectorizer.transform([
+                _technical_document(candidate, skills),
+                _technical_document(job, required | preferred),
+            ])
+            cosine = float((vectors[0] @ vectors[1].T).toarray()[0, 0])
+        return self._components(candidate, skills, job, (required, preferred), cosine)
 
 
 def match_candidate_to_job(candidate: dict, job: dict,
