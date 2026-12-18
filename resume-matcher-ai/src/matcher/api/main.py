@@ -14,6 +14,7 @@ from fastapi.responses import JSONResponse
 from matcher.api.schemas import HealthResponse, MatchRequest, MatchResponse
 from matcher.ranking.hybrid_matcher import DEFAULT_CONFIG, PROJECT_ROOT, HybridMatcher
 from matcher.taxonomy.normalizer import extract_skills
+from matcher.safety.guardrails import sanitize_resume
 
 DEFAULT_CATALOG = PROJECT_ROOT / "data" / "synthetic" / "jobs.jsonl"
 
@@ -71,7 +72,10 @@ def create_app(catalog_path: str | Path = DEFAULT_CATALOG,
         matcher = get_matcher(request)
         # Privacy boundary: read the resume only to extract canonical skills.
         # Never feed user prose, job title or demographic details to TF-IDF.
-        skills = extract_skills(payload.candidate_resume)["canonical_skills"]
+        # Remove detected directives and PII before lexical skill extraction;
+        # otherwise injected skill names could inflate deterministic coverage.
+        safe_resume = sanitize_resume(payload.candidate_resume)
+        skills = extract_skills(safe_resume.text)["canonical_skills"]
         candidate = {"raw_skills": skills, "years_exp": payload.candidate_years_exp}
         job = {
             "job_id": "ad_hoc",
