@@ -1,52 +1,55 @@
-# Resume Matcher AI — Week 1
+# Resume Matcher AI — v1.0.0
 
-A CPU-only reproducible foundation for a smart resume-to-job matching assistant. This milestone generates completely fictional candidate profiles, job listings and application outcomes. No external datasets, network calls, GPU or paid API keys are required to generate data.
+Python project for the explainable resume-to-job matching capstone. See the [repository overview](../README.md), [model card](../MODEL_CARD.md), [changelog](../CHANGELOG.md) and [proposed rollback runbook](../RUNBOOK.md).
 
-## Three-step setup
+## Local setup
 
-1. Clone your GitHub repository, enter the project directory and create a virtual environment using Python 3.11 or 3.12. Activate it.
-   ```bash
-   python -m venv .venv
-   ```
-   Windows PowerShell: ` .venv\Scripts\Activate.ps1 `. macOS/Linux: `source .venv/bin/activate`.
-2. Install the pinned dependencies:
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
-3. Reproduce the dataset and run all checks in one command:
-   ```bash
-   python scripts/reproduce.py
-   ```
+From this directory:
 
-To generate only data: `python src/matcher/data_gen.py --seed 42`.
-
-To run only tests: `python -m pytest -q`. Standard-library fallback: `python -m unittest discover -s tests -v`.
-
-## Synthetic datasets
-
-Generated and included under `data/synthetic/`:
-
-| File | Count | Fields |
-| --- | ---: | --- |
-| candidates.jsonl | 300 | candidate_id, city, years_exp, raw_skills, resume_text |
-| jobs.jsonl | 60 | job_id, title, required_skills, preferred_skills, created_at |
-| outcomes.jsonl | 1,200 | candidate_id, job_id, applied_at, shortlisted |
-
-The fixed seed 42, fixed UTC time window (January 1–June 30, 2026), stable record order and sorted JSON keys ensure byte-identical JSONL output from repeat runs with the same Python version. Data contains mixed-case skills, trailing whitespace, skill aliases and sparse fresh-graduate profiles. All applications reference existing jobs and candidates; application dates cannot precede posting dates. Shortlisting labels are synthetic, noisy binary outcomes based on canonical skill overlap. These labels are for demonstration only and should not be used to claim validated hiring performance or fairness.
-
-## Repository layout
-
-```
-src/matcher/data_gen.py      # Seeded data generation
-src/matcher/taxonomy/       # Placeholder: Week 2
-src/matcher/ranking/        # Placeholder: Week 3
-src/matcher/safety/         # Placeholder: Week 4
-src/matcher/api/            # Placeholder: Week 3
-tests/test_data_gen.py      # Determinism and integrity checks
-data/synthetic/             # Generated JSONL
-scripts/reproduce.py        # One-command generation + pytest
-requirements.txt            # Pinned direct dependencies
-.env.example                # Placeholder config, no secrets
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m pytest -v
+python -m uvicorn matcher.api.main:app --app-dir src --host 127.0.0.1 --port 8000
 ```
 
-The generator accepts `--output-dir` for an alternative destination and `--seed` for experiments. Configuration in `.env.example` is illustrative; the Week 1 generator uses CLI arguments and defaults.
+Use http://127.0.0.1:8000/docs. Mac/Linux: activate with `source .venv/bin/activate`. The service fits a TF-IDF vocabulary once at startup and supports single candidate-job scoring. It requires no paid key.
+
+## Measured offline evidence
+
+| Method | Precision@5 | NDCG@10 |
+| --- | ---: | ---: |
+| Keyword baseline | 0.9500 | 0.9971 |
+| Hybrid ranker | 0.9500 | 0.9991 |
+
+120 frozen synthetic evaluation pairs, 12 queries, 24 hard negatives. Four-Fifths ratio 1.000 on the 20-record mirrored cohort; 181 Windows pytest tests and 8 red-team probes passed. Results are local and synthetic, not production guarantees.
+
+## Reproduction and demonstration
+
+```powershell
+python src/matcher/data_gen.py --seed 42
+python scripts/evaluate_hybrid.py
+python scripts/audit_counterfactual_fairness.py
+python scripts/run_red_team.py
+```
+
+While Uvicorn is running in a separate terminal:
+
+```powershell
+python scripts/release_demo.py
+```
+
+The release recording guide is [docs/release-demo.md](docs/release-demo.md). Test payloads are [strong](examples/demo_strong.json) and [low](examples/demo_low.json).
+
+## Layout
+
+- `data/synthetic/`: 300 candidates, 60 jobs and 1,200 outcomes (seed 42).
+- `data/evaluation/`: immutable Golden Set, checksum manifest and measured reports.
+- `data/taxonomy.json`: 100 canonical skills and 252 aliases.
+- `config/hybrid_ranker.json`: weights and mandatory cap.
+- `src/matcher/`: generator, taxonomy, ranking, safety, FastAPI.
+- `tests/`: deterministic unit, evaluation, fairness, API and red-team checks.
+- `docs/`: implementation and evaluation documentation.
+
+See also [API](docs/match-api.md), [hybrid ranker](docs/hybrid-matcher.md), [taxonomy](docs/skill-taxonomy.md), [feedback guardrails](docs/llm-guardrails.md), [release gates](docs/week5-evaluation-gates.md), and [red-team log](docs/week5-red-team-resolution.md).
