@@ -4,7 +4,7 @@
 
 An explainable, CPU-only resume-to-job matching assistant. It returns a 0–100 skill-fit score, matched and missing required skills, and supports grounded offline career guidance. It is a decision-support prototype, not an automated hiring system.
 
-**Demo recording:** PENDING — replace this line with the actual accessible 3–5 minute recording URL before publishing the release.
+**Demo Recording:** [Watch Project Demo (3:23)](https://drive.google.com/file/d/1f7_iBvlGyctiFLiJFSOWt-xodCpU-BgK/view?usp=sharing)
 
 ## Quick start
 
