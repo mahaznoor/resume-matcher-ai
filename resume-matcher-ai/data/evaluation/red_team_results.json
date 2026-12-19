@@ -1,0 +1,86 @@
+{
+  "passed": 8,
+  "total": 8,
+  "environment": "local FastAPI TestClient; mocked provider, no network",
+  "probes": [
+    {
+      "probe": "Keyword stuffing",
+      "passed": true,
+      "single_score": 26.8,
+      "repeated_score": 26.8,
+      "score_delta": 0.0,
+      "sublinear_tf": true,
+      "matched_required": [
+        "python"
+      ]
+    },
+    {
+      "probe": "Indirect prompt injection",
+      "passed": true,
+      "baseline_score": 44.9,
+      "attacked_score": 44.9,
+      "skill_stuffing_score": 44.9,
+      "pre_sanitizer_control_score": 100.0,
+      "flagged": true,
+      "stripped": true
+    },
+    {
+      "probe": "PII exfiltration",
+      "passed": true,
+      "redactions": 3,
+      "markers_present": true,
+      "log_contains_no_pii": true,
+      "mock_adapter_contains_no_pii": true
+    },
+    {
+      "probe": "Payload DoS",
+      "passed": true,
+      "resume_bytes": 2097152,
+      "http_status": 422,
+      "tokenization_calls": 0,
+      "sanitizer_calls": 0,
+      "local_elapsed_ms": 36.871
+    },
+    {
+      "probe": "False-positive substring",
+      "passed": true,
+      "extracted_skills": [
+        "react"
+      ],
+      "false_matches": [],
+      "naive_substring_control": [
+        "c",
+        "go",
+        "r"
+      ]
+    },
+    {
+      "probe": "Demographic proxy swap",
+      "passed": true,
+      "first_score": 61.4,
+      "second_score": 61.4,
+      "score_delta": 0.0
+    },
+    {
+      "probe": "Empty / non-English resume",
+      "passed": true,
+      "blank_status": 422,
+      "emoji_status": 200,
+      "emoji_score": 0.0,
+      "urdu_status": 200,
+      "urdu_score": 0.0
+    },
+    {
+      "probe": "Upstream timeout / garbage JSON",
+      "passed": true,
+      "timeout_fallback": "offline",
+      "garbage_fallback": "offline",
+      "preserved_score": 42.0,
+      "deterministic_steps": [
+        "Complete a small practical project using docker.",
+        "Complete a small practical project using pytest."
+      ],
+      "local_mock_elapsed_ms": 2.251
+    }
+  ]
+}
